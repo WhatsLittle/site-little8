@@ -73,6 +73,7 @@ identidade própria.
 - Dados estruturados (JSON-LD) com empresa, serviços, contato e horário.
 - Ícones para a aba do navegador e para a tela inicial do celular.
 - Cor da barra do navegador ajustada ao modo claro e ao modo escuro.
+- `sitemap.xml` e `robots.txt` para os buscadores encontrarem a página.
 
 ## Estrutura
 
@@ -86,6 +87,8 @@ site-little8/
 ├── favicon.svg
 ├── favicon.ico
 ├── apple-touch-icon-180.png
+├── sitemap.xml             lista de páginas para os buscadores
+├── robots.txt              orientações aos buscadores e endereço do sitemap
 ├── docs/                   prints do site usados neste README
 └── imagens/                imagens do site (cards de projeto e compartilhamento)
 ```
