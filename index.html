@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Little8 é um estúdio digital que cria sites institucionais, landing pages e agentes de IA para negócios de todo o Brasil."
+    >
+    <title>Little8 · Sites, landing pages e agentes de IA</title>
+
+    <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#151514" media="(prefers-color-scheme: dark)">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Little8">
+    <meta property="og:title" content="Little8 · Sites, landing pages e agentes de IA">
+    <meta
+        property="og:description"
+        content="Estúdio digital que cria sites institucionais, landing pages e agentes de IA para negócios de todo o Brasil."
+    >
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://little8.com.br/">
+    <meta property="og:url" content="https://little8.com.br/">
+    <meta property="og:image" content="https://little8.com.br/imagens/compartilhamento.png">
+    <meta property="og:image:alt" content="Little8: sites, landing pages e agentes de IA">
+
+    <link rel="icon" href="./favicon.ico" sizes="any">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./apple-touch-icon-180.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
+    >
+
+    <!--
+        Único script fora do fim do body: é minúsculo e precisa rodar antes
+        da primeira pintura para a página já abrir no tema certo.
+    -->
+    <script src="tema-inicial.js"></script>
+
+    <link rel="stylesheet" href="estilo.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ProfessionalService",
+                "@id": "https://little8.com.br/#estudio",
+                "name": "Little8",
+                "url": "https://little8.com.br/",
+                "logo": "https://little8.com.br/apple-touch-icon-180.png",
+                "image": "https://little8.com.br/imagens/compartilhamento.png",
+                "description": "Estúdio digital que cria sites institucionais, landing pages e agentes de IA para negócios de todo o Brasil.",
+                "telephone": "+55 11 93096-0247",
+                "email": "little8.works@gmail.com",
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "Brasil"
+                },
+                "openingHoursSpecification": {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": [
+                        "Monday",
+                        "Tuesday",
+                        "Wednesday",
+                        "Thursday",
+                        "Friday"
+                    ],
+                    "opens": "09:00",
+                    "closes": "18:00"
+                },
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Serviços",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Sites institucionais"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Landing pages"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Agentes de IA e automações"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://little8.com.br/#site",
+                "url": "https://little8.com.br/",
+                "name": "Little8",
+                "inLanguage": "pt-BR",
+                "publisher": {
+                    "@id": "https://little8.com.br/#estudio"
+                }
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a class="link-pular-conteudo rotulo-pequeno" href="#conteudo-principal">
+        Pular para o conteúdo
+    </a>
+
+    <div class="pagina-jornal">
+
+        <header class="topo-jornal">
+            <div class="barra-superior">
+                <p class="barra-superior__edicao rotulo-pequeno">
+                    Estúdio digital • Edição <span class="ano-atual">2026</span>
+                </p>
+                <time class="barra-superior__data rotulo-pequeno"></time>
+                <div class="barra-superior__acoes">
+                    <button
+                        class="botao-tema"
+                        type="button"
+                        aria-label="Ativar modo escuro"
+                        hidden
+                    >
+                        <svg
+                            class="botao-tema__icone botao-tema__icone--lua"
+                            viewBox="0 0 24 24"
+                            aria-hidden="true"
+                        >
+                            <path
+                                d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linejoin="round"
+                            />
+                        </svg>
+                        <svg
+                            class="botao-tema__icone botao-tema__icone--sol"
+                            viewBox="0 0 24 24"
+                            aria-hidden="true"
+                        >
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="4"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                            />
+                            <path
+                                d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                            />
+                        </svg>
+                    </button>
+                    <a class="botao-orcamento rotulo-pequeno" href="#orcamento">
+                        Pedir orçamento
+                    </a>
+                </div>
+            </div>
+
+            <div class="cabecalho-jornal">
+                <p class="logotipo-principal">
+                    <svg
+                        class="logotipo-principal__imagem"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 560 200"
+                        role="img"
+                        aria-label="Little8"
+                    >
+                        <text
+                            x="280"
+                            y="120"
+                            text-anchor="middle"
+                            font-family="'DM Serif Display', Georgia, serif"
+                            font-size="128"
+                            fill="currentColor"
+                        >Little<tspan fill="#E8572B">8</tspan></text>
+                        <line
+                            x1="40"
+                            y1="140"
+                            x2="520"
+                            y2="140"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                        />
+                        <line
+                            x1="40"
+                            y1="145"
+                            x2="520"
+                            y2="145"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                        />
+                        <text
+                            x="280"
+                            y="172"
+                            text-anchor="middle"
+                            font-family="Inter, system-ui, sans-serif"
+                            font-size="12"
+                            font-weight="600"
+                            letter-spacing="3.2"
+                            fill="currentColor"
+                        >SITES · LANDING PAGES · AGENTES DE IA</text>
+                    </svg>
+                </p>
+                <h1 class="subtitulo-cabecalho">
+                    Sites, landing pages e agentes de IA sob medida para o seu
+                    negócio ser encontrado, escolhido e lembrado.
+                </h1>
+            </div>
+        </header>
+
+        <nav class="navegacao-secoes" aria-label="Seções do site">
+            <ul class="navegacao-secoes__lista">
+                <li>
+                    <a class="navegacao-secoes__link rotulo-pequeno" href="#servicos">Serviços</a>
+                </li>
+                <li>
+                    <a class="navegacao-secoes__link rotulo-pequeno" href="#projetos">Projetos</a>
+                </li>
+                <li>
+                    <a class="navegacao-secoes__link rotulo-pequeno" href="#como-funciona">Como funciona</a>
+                </li>
+                <li>
+                    <a class="navegacao-secoes__link rotulo-pequeno" href="#duvidas">Dúvidas</a>
+                </li>
+                <li>
+                    <a class="navegacao-secoes__link rotulo-pequeno" href="#orcamento">Orçamento</a>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="conteudo-principal" id="conteudo-principal" tabindex="-1">
+
+            <section
+                class="secao-jornal secao-servicos"
+                id="servicos"
+                aria-labelledby="titulo-servicos"
+            >
+                <div class="cabecalho-secao">
+                    <p class="cabecalho-secao__rotulo rotulo-pequeno">Serviços</p>
+                    <h2 class="cabecalho-secao__titulo" id="titulo-servicos">
+                        O que a Little8 faz pelo seu negócio
+                    </h2>
+                </div>
+
+                <div class="grade-servicos">
+
+                    <article class="cartao-servico">
+                        <p class="cartao-servico__numero rotulo-pequeno">
+                            <span class="marcador-quadrado" aria-hidden="true"></span>
+                            01
+                        </p>
+                        <h3 class="cartao-servico__titulo">Sites Institucionais</h3>
+                        <p class="cartao-servico__descricao">
+                            O endereço oficial da sua empresa na internet:
+                            passa confiança logo na primeira visita e abre
+                            rápido em qualquer aparelho.
+                        </p>
+                        <ul class="lista-beneficios">
+                            <li class="lista-beneficios__item">Autoridade digital</li>
+                            <li class="lista-beneficios__item">Presença profissional</li>
+                            <li class="lista-beneficios__item">Carregamento rápido</li>
+                        </ul>
+                    </article>
+
+                    <article class="cartao-servico">
+                        <p class="cartao-servico__numero rotulo-pequeno">
+                            <span class="marcador-quadrado" aria-hidden="true"></span>
+                            02
+                        </p>
+                        <h3 class="cartao-servico__titulo">Landing Pages</h3>
+                        <p class="cartao-servico__descricao">
+                            Uma página com um único objetivo: levar o
+                            visitante da sua campanha a pedir orçamento,
+                            agendar ou deixar o contato.
+                        </p>
+                        <ul class="lista-beneficios">
+                            <li class="lista-beneficios__item">Foco em conversão</li>
+                            <li class="lista-beneficios__item">Pronta para campanhas</li>
+                            <li class="lista-beneficios__item">Captura de clientes</li>
+                        </ul>
+                    </article>
+
+                    <article class="cartao-servico">
+                        <p class="cartao-servico__numero rotulo-pequeno">
+                            <span class="marcador-quadrado" aria-hidden="true"></span>
+                            03
+                        </p>
+                        <h3 class="cartao-servico__titulo">
+                            Agentes de IA &amp; Automações
+                        </h3>
+                        <p class="cartao-servico__descricao">
+                            Um atendente virtual que responde seus clientes a
+                            qualquer hora e tira as tarefas repetitivas das
+                            mãos da sua equipe.
+                        </p>
+                        <ul class="lista-beneficios">
+                            <li class="lista-beneficios__item">Atendimento inteligente</li>
+                            <li class="lista-beneficios__item">Respostas a qualquer hora</li>
+                            <li class="lista-beneficios__item">Ganho de tempo operacional</li>
+                        </ul>
+                    </article>
+
+                </div>
+
+                <p class="chamada-secao">
+                    <a class="botao-proposta rotulo-pequeno" href="#orcamento">
+                        Solicitar proposta <span aria-hidden="true">→</span>
+                    </a>
+                </p>
+            </section>
+
+            <section
+                class="secao-jornal secao-projetos"
+                id="projetos"
+                aria-labelledby="titulo-projetos"
+            >
+                <div class="cabecalho-secao">
+                    <p class="cabecalho-secao__rotulo rotulo-pequeno">Projetos selecionados</p>
+                    <h2 class="cabecalho-secao__titulo" id="titulo-projetos">
+                        Trabalhos em destaque
+                    </h2>
+                </div>
+
+                <div class="grade-projetos">
+
+                    <article class="cartao-projeto">
+                        <div class="cartao-projeto__moldura">
+                            <img
+                                class="cartao-projeto__imagem"
+                                src="./imagens/projeto-odonto-asklea.webp"
+                                alt="Página inicial do site institucional da clínica odontológica Askléa"
+                                width="1200"
+                                height="750"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                        <p class="cartao-projeto__numero rotulo-pequeno">
+                            <span class="marcador-quadrado" aria-hidden="true"></span>
+                            Projeto Nº 1
+                        </p>
+                        <h3 class="cartao-projeto__titulo">
+                            Site institucional para clínica odontológica
+                        </h3>
+                        <p class="cartao-projeto__descricao">
+                            Serviços, equipe e contato em uma página clara,
+                            para o paciente encontrar o que precisa e marcar
+                            a consulta sem esforço.
+                        </p>
+                        <ul class="lista-etiquetas" role="list" aria-label="Destaques">
+                            <li class="etiqueta-valor rotulo-pequeno">Presença profissional</li>
+                            <li class="etiqueta-valor rotulo-pequeno">Otimizado para celular</li>
+                            <li class="etiqueta-valor rotulo-pequeno">Agendamento rápido</li>
+                        </ul>
+                        <div class="cartao-projeto__links">
+                            <a
+                                class="link-seta rotulo-pequeno"
+                                href="https://asklea.little8.com.br"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Ver projeto ao vivo
+                                <span aria-hidden="true">→</span>
+                                <span class="texto-oculto-visualmente">: clínica odontológica Askléa (abre em nova aba)</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="cartao-projeto">
+                        <div class="cartao-projeto__moldura">
+                            <img
+                                class="cartao-projeto__imagem"
+                                src="./imagens/projeto-vidracaria.webp"
+                                alt="Página inicial da landing page da vidraçaria Métrica Vidros"
+                                width="992"
+                                height="907"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                        <p class="cartao-projeto__numero rotulo-pequeno">
+                            <span class="marcador-quadrado" aria-hidden="true"></span>
+                            Projeto Nº 2
+                        </p>
+                        <h3 class="cartao-projeto__titulo">
+                            Landing page para a vidraçaria Métrica Vidros
+                        </h3>
+                        <p class="cartao-projeto__descricao">
+                            Catálogo de especialidades, galeria com
+                            visualização ampliada, agendamento de visita
+                            técnica gratuita direto para o WhatsApp e
+                            conformidade com a LGPD.
+                        </p>
+                        <ul class="lista-etiquetas" role="list" aria-label="Destaques">
+                            <li class="etiqueta-valor rotulo-pequeno">Foco em conversão</li>
+                            <li class="etiqueta-valor rotulo-pequeno">Otimizado para celular</li>
+                            <li class="etiqueta-valor rotulo-pequeno">Conformidade com a LGPD</li>
+                        </ul>
+                        <div class="cartao-projeto__links">
+                            <a
+                                class="link-seta rotulo-pequeno"
+                                href="https://whatslittle.github.io/metricavidros-landingpage/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Ver projeto ao vivo
+                                <span aria-hidden="true">→</span>
+                                <span class="texto-oculto-visualmente">: Métrica Vidros (abre em nova aba)</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="cartao-projeto">
+                        <div class="cartao-projeto__moldura">
+                            <img
+                                class="cartao-projeto__imagem"
+                                src="./imagens/projeto-oficina-mecanica.webp"
+                                alt="Página inicial da landing page da oficina mecânica CarCraft"
+                                width="1200"
+                                height="750"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                        <p class="cartao-projeto__numero rotulo-pequeno">
+                            <span class="marcador-quadrado" aria-hidden="true"></span>
+                            Projeto Nº 3
+                        </p>
+                        <h3 class="cartao-projeto__titulo">
+                            Landing page para oficina mecânica
+                        </h3>
+                        <p class="cartao-projeto__descricao">
+                            Serviços, localização e contato à mão, para o
+                            cliente achar a oficina e chamar em poucos
+                            toques.
+                        </p>
+                        <ul class="lista-etiquetas" role="list" aria-label="Destaques">
+                            <li class="etiqueta-valor rotulo-pequeno">Contato em um toque</li>
+                            <li class="etiqueta-valor rotulo-pequeno">Otimizado para celular</li>
+                            <li class="etiqueta-valor rotulo-pequeno">Localização integrada</li>
+                        </ul>
+                        <div class="cartao-projeto__links">
+                            <a
+                                class="link-seta rotulo-pequeno"
+                                href="https://carcraft.little8.com.br"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Ver projeto ao vivo
+                                <span aria-hidden="true">→</span>
+                                <span class="texto-oculto-visualmente">: oficina mecânica CarCraft (abre em nova aba)</span>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="legenda-editorial">
+                    Modelos de referência desenvolvidos para demonstrar
+                    velocidade, design e conversão.
+                </p>
+            </section>
+
+            <section
+                class="secao-jornal secao-processo"
+                id="como-funciona"
+                aria-labelledby="titulo-processo"
+            >
+                <div class="cabecalho-secao">
+                    <p class="cabecalho-secao__rotulo rotulo-pequeno">Como funciona</p>
+                    <h2 class="cabecalho-secao__titulo" id="titulo-processo">
+                        Do primeiro contato ao site no ar
+                    </h2>
+                </div>
+
+                <ol class="grade-processo">
+                    <li class="passo-processo">
+                        <p class="passo-processo__numero" aria-hidden="true">01</p>
+                        <h3 class="passo-processo__titulo">Diagnóstico e Proposta</h3>
+                        <p class="passo-processo__descricao">
+                            Uma conversa para entender o seu negócio e o
+                            seu objetivo. Você recebe uma proposta clara,
+                            com escopo, prazo e valor.
+                        </p>
+                    </li>
+                    <li class="passo-processo">
+                        <p class="passo-processo__numero" aria-hidden="true">02</p>
+                        <h3 class="passo-processo__titulo">Design e Desenvolvimento</h3>
+                        <p class="passo-processo__descricao">
+                            O projeto ganha forma e você acompanha cada
+                            etapa, aprovando o visual e os textos antes da
+                            publicação.
+                        </p>
+                    </li>
+                    <li class="passo-processo">
+                        <p class="passo-processo__numero" aria-hidden="true">03</p>
+                        <h3 class="passo-processo__titulo">Publicação e Suporte</h3>
+                        <p class="passo-processo__descricao">
+                            O site entra no ar no seu endereço e a Little8
+                            continua por perto para ajustes e dúvidas.
+                        </p>
+                    </li>
+                </ol>
+            </section>
+
+            <section
+                class="secao-jornal secao-duvidas"
+                id="duvidas"
+                aria-labelledby="titulo-duvidas"
+            >
+                <div class="cabecalho-secao">
+                    <p class="cabecalho-secao__rotulo rotulo-pequeno">Dúvidas</p>
+                    <h2 class="cabecalho-secao__titulo" id="titulo-duvidas">
+                        Dúvidas frequentes
+                    </h2>
+                </div>
+
+                <div class="lista-duvidas">
+
+                    <div class="pergunta-frequente">
+                        <h3 class="pergunta-frequente__titulo">
+                            <button
+                                class="pergunta-frequente__botao"
+                                type="button"
+                                aria-expanded="true"
+                                aria-controls="resposta-prazo"
+                            >
+                                Qual é o prazo médio de entrega?
+                            </button>
+                        </h3>
+                        <div class="pergunta-frequente__resposta" id="resposta-prazo">
+                            <p>
+                                Uma landing page costuma ficar pronta
+                                em 7 a 10 dias úteis, e um site
+                                institucional, em 2 a 4 semanas. O
+                                prazo exato vem na proposta e começa a
+                                contar quando você envia os textos e
+                                as imagens.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="pergunta-frequente">
+                        <h3 class="pergunta-frequente__titulo">
+                            <button
+                                class="pergunta-frequente__botao"
+                                type="button"
+                                aria-expanded="true"
+                                aria-controls="resposta-pagamento"
+                            >
+                                Quais são as formas de pagamento?
+                            </button>
+                        </h3>
+                        <div class="pergunta-frequente__resposta" id="resposta-pagamento">
+                            <p>
+                                O pagamento é dividido em duas partes:
+                                metade na aprovação da proposta e
+                                metade na entrega. Aceitamos Pix e
+                                transferência bancária.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="pergunta-frequente">
+                        <h3 class="pergunta-frequente__titulo">
+                            <button
+                                class="pergunta-frequente__botao"
+                                type="button"
+                                aria-expanded="true"
+                                aria-controls="resposta-suporte"
+                            >
+                                Como funciona o suporte depois da entrega?
+                            </button>
+                        </h3>
+                        <div class="pergunta-frequente__resposta" id="resposta-suporte">
+                            <p>
+                                Depois da publicação, você conta com
+                                30 dias de suporte para ajustes e
+                                dúvidas, sem custo. Passado esse
+                                período, é possível contratar um plano
+                                mensal de manutenção ou pedir ajustes
+                                avulsos.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="pergunta-frequente">
+                        <h3 class="pergunta-frequente__titulo">
+                            <button
+                                class="pergunta-frequente__botao"
+                                type="button"
+                                aria-expanded="true"
+                                aria-controls="resposta-agente"
+                            >
+                                O que é um Agente de IA?
+                            </button>
+                        </h3>
+                        <div class="pergunta-frequente__resposta" id="resposta-agente">
+                            <p>
+                                É um atendente virtual treinado com as
+                                informações do seu negócio. Ele
+                                responde dúvidas, apresenta serviços e
+                                encaminha pedidos pelo WhatsApp ou
+                                pelo site, a qualquer hora, e passa a
+                                conversa para uma pessoa quando for
+                                preciso.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section
+                class="secao-jornal secao-orcamento"
+                id="orcamento"
+                aria-labelledby="titulo-orcamento"
+            >
+                <div class="cabecalho-secao">
+                    <p class="cabecalho-secao__rotulo rotulo-pequeno">Orçamento &amp; expediente</p>
+                    <h2 class="cabecalho-secao__titulo" id="titulo-orcamento">
+                        Vamos tirar o seu projeto do papel?
+                    </h2>
+                </div>
+
+                <div class="secao-orcamento__conteudo">
+
+                    <div class="area-formulario">
+                        <form class="formulario-orcamento" method="post">
+                            <div class="campo-formulario">
+                                <label class="campo-formulario__rotulo rotulo-pequeno" for="campo-nome">
+                                    Nome
+                                </label>
+                                <input
+                                    class="campo-formulario__entrada"
+                                    id="campo-nome"
+                                    name="nome"
+                                    type="text"
+                                    autocomplete="name"
+                                    maxlength="80"
+                                    required
+                                >
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label class="campo-formulario__rotulo rotulo-pequeno" for="campo-contato">
+                                    WhatsApp ou e-mail
+                                </label>
+                                <input
+                                    class="campo-formulario__entrada"
+                                    id="campo-contato"
+                                    name="contato"
+                                    type="text"
+                                    maxlength="80"
+                                    required
+                                >
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label class="campo-formulario__rotulo rotulo-pequeno" for="campo-servico">
+                                    Serviço
+                                </label>
+                                <select
+                                    class="campo-formulario__entrada"
+                                    id="campo-servico"
+                                    name="servico"
+                                    required
+                                >
+                                    <option value="" selected disabled>Selecione um serviço</option>
+                                    <option>Site Institucional</option>
+                                    <option>Landing Page</option>
+                                    <option>Agente de IA</option>
+                                    <option>Outro projeto</option>
+                                </select>
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label class="campo-formulario__rotulo rotulo-pequeno" for="campo-mensagem">
+                                    Mensagem (opcional)
+                                </label>
+                                <textarea
+                                    class="campo-formulario__entrada campo-formulario__entrada--mensagem"
+                                    id="campo-mensagem"
+                                    name="mensagem"
+                                    rows="3"
+                                    maxlength="400"
+                                ></textarea>
+                            </div>
+
+                            <button class="botao-enviar rotulo-pequeno" type="submit">
+                                Enviar pedido pelo WhatsApp
+                            </button>
+
+                            <p class="formulario-orcamento__retorno" role="status"></p>
+
+                            <p class="formulario-orcamento__aviso">
+                                Seus dados não ficam guardados neste site: o
+                                pedido abre direto no seu WhatsApp.
+                            </p>
+                        </form>
+                    </div>
+
+                    <div class="area-expediente">
+                        <svg
+                            class="selo"
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="160"
+                            height="160"
+                            viewBox="0 0 200 200"
+                            aria-hidden="true"
+                        >
+                            <defs>
+                                <path
+                                    id="anel-texto"
+                                    d="M 100,100 m -66,0 a 66,66 0 1,1 132,0 a 66,66 0 1,1 -132,0"
+                                />
+                            </defs>
+                            <circle
+                                cx="100"
+                                cy="100"
+                                r="95"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="3"
+                            />
+                            <circle
+                                cx="100"
+                                cy="100"
+                                r="86"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1"
+                            />
+                            <circle
+                                cx="100"
+                                cy="100"
+                                r="60"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1"
+                            />
+                            <text
+                                font-family="Inter, system-ui, sans-serif"
+                                class="selo__anel-texto"
+                                font-size="12.5"
+                                font-weight="600"
+                                fill="currentColor"
+                            >
+                                <textPath
+                                    href="#anel-texto"
+                                    startOffset="0"
+                                    textLength="414"
+                                    lengthAdjust="spacing"
+                                >SITES · LANDING PAGES · AGENTES DE IA ·&#160;</textPath>
+                            </text>
+                            <text
+                                x="101.5"
+                                y="82"
+                                text-anchor="middle"
+                                font-family="'DM Serif Display', Georgia, serif"
+                                font-size="16"
+                                letter-spacing="3"
+                                fill="currentColor"
+                            >LITTLE</text>
+                            <text
+                                x="100"
+                                y="146"
+                                text-anchor="middle"
+                                font-family="'DM Serif Display', Georgia, serif"
+                                font-size="74"
+                                fill="#E8572B"
+                            >8</text>
+                        </svg>
+
+                        <div class="expediente">
+                            <h3 class="expediente__titulo rotulo-pequeno">Canais diretos</h3>
+                            <ul class="lista-contatos">
+                                <li>
+                                    <a
+                                        class="link-contato link-contato--whatsapp"
+                                        href="https://wa.me/5511930960247"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        WhatsApp
+                                        <span aria-hidden="true">↗</span>
+                                        <span class="texto-oculto-visualmente">(abre em nova aba)</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="link-contato" href="mailto:little8.works@gmail.com">
+                                        E-mail <span aria-hidden="true">↗</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a
+                                        class="link-contato"
+                                        href="https://instagram.com/little8.works"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        Instagram
+                                        <span aria-hidden="true">↗</span>
+                                        <span class="texto-oculto-visualmente">(abre em nova aba)</span>
+                                    </a>
+                                </li>
+                            </ul>
+
+                            <h3 class="expediente__titulo rotulo-pequeno">Horário de atendimento</h3>
+                            <p class="expediente__horario">
+                                <span class="expediente__linha">Segunda a sexta, das 9h às 18h</span>
+                                <span class="expediente__linha">Atendimento online para todo o Brasil</span>
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="rodape-jornal">
+            <p class="rodape-jornal__direitos rotulo-pequeno">
+                © <span class="ano-atual">2026</span> Little8 •
+                <button class="botao-privacidade rotulo-pequeno" type="button">
+                    Política de Privacidade
+                </button>
+            </p>
+        </footer>
+
+    </div>
+
+    <a
+        class="botao-whatsapp-fixo"
+        href="#orcamento"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        <svg
+            class="botao-whatsapp-fixo__icone botao-whatsapp-fixo__icone--branco"
+            viewBox="0 0 720 720"
+            aria-hidden="true"
+            focusable="false"
+        >
+            <path
+                fill="#fff"
+                d="M360,0
+                C161.18,0,0,161.18,0,360
+                c0,65.41,17.45,126.75,47.94,179.61
+                L0,720
+                l187.02-44.21
+                c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360
+                S558.82,0,360,0
+                Z
+                M360,655.52
+                c-60.17,0-116.13-17.98-162.82-48.87
+                l-110.49,28.14,30.99-105.61
+                c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52
+                s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52
+                Z"
+            />
+            <path
+                fill="#fff"
+                d="M444.35,407.52
+                l87.1,41.06
+                c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49
+                    -7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36
+                s-41.58-47.52-55.37-73.19
+                c-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41
+                    -.36,8.46,2.2,10.34,6.2
+                l41.07,87.1
+                c1.94,4.12,1.09,9.02-2.13,12.24
+                l-30.61,30.61
+                c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,
+                    37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4
+                l30.61-30.61
+                c3.22-3.22,8.12-4.08,12.24-2.13
+                Z"
+            />
+        </svg>
+        <svg
+            class="botao-whatsapp-fixo__icone botao-whatsapp-fixo__icone--preto"
+            viewBox="0 0 720 720"
+            aria-hidden="true"
+            focusable="false"
+        >
+            <path
+                fill="#111b21"
+                d="M360,0
+                C161.18,0,0,161.18,0,360
+                c0,65.41,17.45,126.75,47.94,179.61
+                L0,720
+                l187.02-44.21
+                c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360
+                S558.82,0,360,0
+                Z
+                M360,655.52
+                c-60.17,0-116.13-17.98-162.82-48.87
+                l-110.49,28.14,30.99-105.61
+                c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52
+                s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52
+                Z"
+            />
+            <path
+                fill="#111b21"
+                d="M444.35,407.52
+                l87.1,41.06
+                c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49
+                    -7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52
+                    -55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02
+                    -26.13,4.41-.36,8.46,2.2,10.34,6.2
+                l41.07,87.1
+                c1.94,4.12,1.09,9.02-2.13,12.24
+                l-30.61,30.61
+                c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,
+                    37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4
+                l30.61-30.61
+                c3.22-3.22,8.12-4.08,12.24-2.13
+                Z"
+            />
+        </svg>
+        <span class="texto-oculto-visualmente">Falar no WhatsApp (abre em nova aba)</span>
+    </a>
+
+    <dialog class="modal-privacidade" aria-labelledby="titulo-privacidade">
+        <div class="modal-privacidade__conteudo">
+            <p class="cabecalho-secao__rotulo rotulo-pequeno">LGPD • Lei nº 13.709/2018</p>
+            <h2 class="modal-privacidade__titulo" id="titulo-privacidade">
+                Política de Privacidade
+            </h2>
+            <div class="modal-privacidade__texto">
+                <p>
+                    <strong>Quais dados pedimos.</strong> Apenas os que
+                    você digita no formulário de orçamento: nome, WhatsApp
+                    ou e-mail, serviço de interesse e mensagem.
+                </p>
+                <p>
+                    <strong>Para que usamos.</strong> Somente para
+                    responder ao seu pedido de orçamento. Não enviamos
+                    publicidade nem repassamos seus dados a terceiros.
+                </p>
+                <p>
+                    <strong>Onde ficam.</strong> Este site não guarda o
+                    que você digita. O formulário monta uma mensagem e
+                    abre o seu WhatsApp; o envio só acontece se você
+                    confirmar por lá.
+                </p>
+                <p>
+                    <strong>Cookies e navegador.</strong> Não usamos
+                    cookies de rastreamento. Guardamos no seu próprio
+                    navegador apenas a escolha entre modo claro e modo
+                    escuro. As fontes são carregadas do Google Fonts, que
+                    pode registrar o seu endereço IP.
+                </p>
+                <p>
+                    <strong>Seus direitos.</strong> Você pode pedir
+                    acesso, correção ou exclusão dos seus dados a
+                    qualquer momento pelo e-mail
+                    <a class="link-contato" href="mailto:little8.works@gmail.com">little8.works@gmail.com</a>.
+                </p>
+            </div>
+
+            <button class="modal-privacidade__fechar botao-enviar rotulo-pequeno" type="button">
+                Entendi
+            </button>
+        </div>
+    </dialog>
+
+    <script src="principal.js"></script>
+</body>
+</html>
